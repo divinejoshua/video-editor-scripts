@@ -1,0 +1,15 @@
+{
+  "name": "video-editor-scripts",
+  "version": "0.1.0",
+  "description": "UGC-style auto-caption burner for videos using Whisper + ffmpeg/libass.",
+  "private": true,
+  "bin": {
+    "autocaption": "./autocaption.js"
+  },
+  "scripts": {
+    "autocaption": "node autocaption.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
